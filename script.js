@@ -116,16 +116,22 @@ function setupTheme() {
   const button = document.getElementById("theme-toggle");
   const system = window.matchMedia("(prefers-color-scheme: dark)");
   let preference = readLocal("ae.theme.v1");
-  if (!["light", "dark"].includes(preference)) preference = null;
+  const themes = ["light", "dark", "blue"];
+  if (!themes.includes(preference)) preference = null;
   function applyTheme() {
     const theme = preference || (system.matches ? "dark" : "light");
     document.documentElement.dataset.theme = theme;
-    button.setAttribute("aria-pressed", String(theme === "dark"));
+    const name = theme.charAt(0).toUpperCase() + theme.slice(1);
+    button.querySelector("span:last-child").textContent = "Theme: " + name;
+    button.setAttribute("aria-label", "Change color theme. Current: " + name);
   }
   button.hidden = false;
   button.addEventListener("click", () => {
     preference =
-      document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      themes[
+        (themes.indexOf(document.documentElement.dataset.theme) + 1) %
+          themes.length
+      ];
     applyTheme();
     writeLocal("ae.theme.v1", preference);
   });

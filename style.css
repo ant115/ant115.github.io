@@ -670,3 +670,20 @@ footer a {
     scroll-behavior: auto;
   }
 }
+
+/* Blue color option added after usability feedback. */
+:root[data-theme="blue"] {
+  color-scheme: light;
+  --paper: #edf5fc;
+  --band: #e0edf8;
+  --panel: #f8fbff;
+  --ink: #142e50;
+  --muted: #38536e;
+  --edge: #7993ad;
+  --fine: #bdcfe0;
+  --accent: #174f92;
+  --button: #204c82;
+  --button-ink: #ffffff;
+  --focus: #174f92;
+  --error: #992b24;
+}

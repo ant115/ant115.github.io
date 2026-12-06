@@ -1,82 +1,326 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
-  <meta name="description" content="Field notes by Antoine Eulacia, an information technology student at FIU. Explore case studies in cloud operations, memory forensics, and accessible web design.">
-  <title>Antoine Eulacia | IT Portfolio &amp; Field Notes</title>
-  <link rel="icon" href="images/icon.jpg" type="image/jpeg">
-  <link rel="stylesheet" href="style.css">
-
-</head>
-<body>
-  <a class="skip" href="#main-content">Skip to main content</a>
-  <header class="mast">
-    <div class="wrap mast-inner">
-      <a class="brand" href="#home" aria-label="Antoine Eulacia, home"><span class="mark" aria-hidden="true">ae.</span><span>Antoine Eulacia</span></a>
-      <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Menu <span class="menu-sign" aria-hidden="true">+</span></button>
-      <nav id="site-nav" aria-label="Primary"><a href="#home">Home</a><a href="#about">About Me</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
-      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false" hidden><span class="phase" aria-hidden="true"></span><span>Dark theme</span></button>
-    </div>
-  </header>
-  <main id="main-content" tabindex="-1">
-    <section class="hero wrap" id="home" aria-labelledby="hero-title" tabindex="-1">
-      <div class="hero-copy">
-        <p class="eyebrow hero-stamp"><span aria-hidden="true"></span> IT student portfolio</p>
-        <h1 id="hero-title">Antoine<br><em>Eulacia<span>.</span></em></h1>
-        <p class="intro">I study information technology at FIU. These are my field notes on cloud systems, digital evidence, and building websites people can use.</p>
-        <a class="primary" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="Field notes by Antoine Eulacia, an information technology student at FIU. Explore case studies in cloud operations, memory forensics, and accessible web design."
+    />
+    <title>Antoine Eulacia | IT Portfolio &amp; Field Notes</title>
+    <link rel="icon" href="images/icon.jpg" type="image/jpeg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main-content">Skip to main content</a>
+    <header class="mast">
+      <div class="wrap mast-inner">
+        <a class="brand" href="#home" aria-label="Antoine Eulacia, home"
+          ><span class="mark" aria-hidden="true">ae.</span
+          ><span>Antoine Eulacia</span></a
+        >
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-controls="site-nav"
+          aria-expanded="false"
+          hidden
+        >
+          Menu <span class="menu-sign" aria-hidden="true">+</span>
+        </button>
+        <nav id="site-nav" aria-label="Primary">
+          <a href="#home">Home</a><a href="#about">About Me</a
+          ><a href="#skills">Skills</a><a href="#projects">Projects</a
+          ><a href="#contact">Contact</a>
+        </nav>
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          type="button"
+          aria-label="Change color theme"
+          hidden
+        >
+          <span class="phase" aria-hidden="true"></span
+          ><span>Theme: Light</span>
+        </button>
       </div>
-      <figure class="hero-plate">
-        <img src="images/hero.jpg" width="1050" height="735" alt="Parallel green signal traces on a drafting grid; one orange trace marks a path through the wave." fetchpriority="high">
-        <figcaption><span>Fig. 01 / Signal study</span><span>Decorative illustration</span></figcaption>
-      </figure>
-    </section>
-
-    <section id="projects" class="band" aria-labelledby="project-title" tabindex="-1">
-      <div class="wrap section-pad">
-        <div class="section-head"><div><p class="eyebrow"><span class="index">01 /</span> Project index</p><h2 id="project-title">Selected work<span>.</span></h2></div><p>Three case studies, from a Linux batch job to the page you’re reading.</p></div>
-        <div class="gallery" id="project-gallery"></div>
-        <noscript><p>Project summaries: the Rainforest catalog export ran a timed Linux batch job; the Windows memory investigation linked processes by ID; this portfolio demonstrates accessible responsive design. Enable JavaScript to open the full notes.</p></noscript>
-      </div>
-    </section>
-
-    <section id="about" class="wrap section-pad split about" aria-labelledby="about-title" tabindex="-1">
-      <div><p class="eyebrow"><span class="index">02 /</span> About me</p><h2 id="about-title">Behind the notes<span>.</span></h2></div>
-      <div class="reading"><p class="lead">I like the point in troubleshooting when a vague complaint becomes a question I can test.</p>
-        <p>I’m an information technology student at Florida International University in Miami. Working with people in the automotive field taught me to ask what happened before I reach for a solution. I bring that habit to my labs: reproduce the symptom, change one thing, and write down what the evidence supports.</p>
-        <p>I’m interested in the space between infrastructure and the people who rely on it. My goal is to work on systems I can troubleshoot and explain clearly.</p>
-      </div>
-    </section>
-
-    <section id="skills" class="band skills-band" aria-labelledby="skills-title" tabindex="-1">
-      <div class="wrap section-pad split"><div><p class="eyebrow"><span class="index">03 /</span> Skills</p><h2 id="skills-title">My toolkit<span>.</span></h2><p class="section-intro">Where I’ve put each skill into practice.</p></div>
-      <table><caption>Skills and evidence from my coursework</caption><thead><tr><th scope="col">Area</th><th scope="col">How I use it</th></tr></thead>
-        <tbody><tr><th scope="row">Cloud &amp; Linux</th><td>Time a batch job, then inspect the exported records to verify its result.</td></tr>
-          <tr><th scope="row">Memory forensics</th><td>Compare process IDs, parent IDs, and timestamps in a Windows memory image.</td></tr>
-          <tr><th scope="row">Front-end development</th><td>Build semantic HTML, fluid CSS layouts, and keyboard-friendly JavaScript interactions.</td></tr>
-          <tr><th scope="row">Version control</th><td>Keep changes in reviewable Git commits and document how to run each project.</td></tr></tbody>
-      </table></div>
-    </section>
-
-    <section id="contact" class="wrap section-pad split contact" aria-labelledby="contact-title" tabindex="-1">
-      <div><p class="eyebrow"><span class="index">04 /</span> Contact</p><h2 id="contact-title">Start a note<span>.</span></h2><p class="section-intro">Use the form to preview a project note. It stays in this tab and does not send email.</p><a class="text-link" href="https://github.com/ant115">My GitHub profile <span aria-hidden="true">↗</span></a></div>
-      <form id="contact-form">
-        <p class="form-hint">Name, email, and message are required.</p>
-        <div class="form-grid">
-          <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required minlength="2" maxlength="70" pattern=".*\S.*" aria-describedby="name-error"><span class="error" id="name-error"></span></div>
-          <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="254" aria-describedby="email-error"><span class="error" id="email-error"></span></div>
+    </header>
+    <main id="main-content" tabindex="-1">
+      <section
+        class="hero wrap"
+        id="home"
+        aria-labelledby="hero-title"
+        tabindex="-1"
+      >
+        <div class="hero-copy">
+          <p class="eyebrow hero-stamp">
+            <span aria-hidden="true"></span> IT student portfolio
+          </p>
+          <h1 id="hero-title">
+            Antoine<br /><em>Eulacia<span>.</span></em>
+          </h1>
+          <p class="intro">
+            I study information technology at FIU. These are my field notes on
+            cloud systems, digital evidence, and building websites people can
+            use.
+          </p>
+          <a class="primary" href="#projects"
+            >Explore my projects <span aria-hidden="true">↓</span></a
+          >
         </div>
-        <div class="field"><label for="topic">Topic</label><select id="topic" name="topic"><option>General question</option><option>Cloud systems</option><option>Memory forensics</option><option>Web development</option></select></div>
-        <fieldset><legend>How much detail?</legend><div class="choices"><label><input type="radio" name="detail" value="Brief overview" checked> Brief overview</label><label><input type="radio" name="detail" value="Technical detail"> Technical detail</label></div></fieldset>
-        <div class="field"><label for="message">Message</label><span class="form-hint" id="message-hint">15–1,200 characters.</span><textarea id="message" name="message" rows="4" required minlength="15" maxlength="1200" aria-describedby="message-hint message-error"></textarea><span class="error" id="message-error"></span></div>
-        <label class="check"><input type="checkbox" name="includeBody" checked> Include my message text in the preview</label>
-        <button class="primary" id="preview-button" type="submit" disabled>Preview my note <span aria-hidden="true">→</span></button>
-        <noscript><p>Enable JavaScript to preview a note. Nothing is submitted.</p></noscript>
-        <p id="form-status" role="status" aria-live="polite" aria-atomic="true"></p><div id="note-preview" hidden></div>
-      </form>
-    </section>
-  </main>
-  <footer><div class="wrap footer-inner"><span>Antoine Eulacia <span aria-hidden="true">/</span> IT field notes</span><a href="#home">Back to top <span aria-hidden="true">↑</span></a></div></footer>
-<script src="script.js"></script></body></html>
+        <figure class="hero-plate">
+          <img
+            src="images/hero.jpg"
+            width="1050"
+            height="735"
+            alt="Parallel green signal traces on a drafting grid; one orange trace marks a path through the wave."
+            fetchpriority="high"
+          />
+          <figcaption>
+            <span>Fig. 01 / Signal study</span
+            ><span>Decorative illustration</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section
+        id="projects"
+        class="band"
+        aria-labelledby="project-title"
+        tabindex="-1"
+      >
+        <div class="wrap section-pad">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">
+                <span class="index">01 /</span> Project index
+              </p>
+              <h2 id="project-title">Selected work<span>.</span></h2>
+            </div>
+            <p>
+              Three case studies, from a Linux batch job to the page you’re
+              reading.
+            </p>
+          </div>
+          <div class="gallery" id="project-gallery"></div>
+          <noscript
+            ><p>
+              Project summaries: the Rainforest catalog export ran a timed Linux
+              batch job; the Windows memory investigation linked processes by
+              ID; this portfolio demonstrates accessible responsive design.
+              Enable JavaScript to open the full notes.
+            </p></noscript
+          >
+        </div>
+      </section>
+
+      <section
+        id="about"
+        class="wrap section-pad split about"
+        aria-labelledby="about-title"
+        tabindex="-1"
+      >
+        <div>
+          <p class="eyebrow"><span class="index">02 /</span> About me</p>
+          <h2 id="about-title">Behind the notes<span>.</span></h2>
+        </div>
+        <div class="reading">
+          <p class="lead">
+            I like the point in troubleshooting when a vague complaint becomes a
+            question I can test.
+          </p>
+          <p>
+            I’m an information technology student at Florida International
+            University in Miami. Working with people in the automotive field
+            taught me to ask what happened before I reach for a solution. I
+            bring that habit to my labs: reproduce the symptom, change one
+            thing, and write down what the evidence supports.
+          </p>
+          <p>
+            I’m interested in the space between infrastructure and the people
+            who rely on it. My goal is to work on systems I can troubleshoot and
+            explain clearly.
+          </p>
+        </div>
+      </section>
+
+      <section
+        id="skills"
+        class="band skills-band"
+        aria-labelledby="skills-title"
+        tabindex="-1"
+      >
+        <div class="wrap section-pad split">
+          <div>
+            <p class="eyebrow"><span class="index">03 /</span> Skills</p>
+            <h2 id="skills-title">My toolkit<span>.</span></h2>
+            <p class="section-intro">
+              Where I’ve put each skill into practice.
+            </p>
+          </div>
+          <table>
+            <caption>
+              Skills and evidence from my coursework
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Area</th>
+                <th scope="col">How I use it</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Cloud &amp; Linux</th>
+                <td>
+                  Time a batch job, then inspect the exported records to verify
+                  its result.
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Memory forensics</th>
+                <td>
+                  Compare process IDs, parent IDs, and timestamps in a Windows
+                  memory image.
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Front-end development</th>
+                <td>
+                  Build semantic HTML, fluid CSS layouts, and keyboard-friendly
+                  JavaScript interactions.
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Version control</th>
+                <td>
+                  Keep changes in reviewable Git commits and document how to run
+                  each project.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section
+        id="contact"
+        class="wrap section-pad split contact"
+        aria-labelledby="contact-title"
+        tabindex="-1"
+      >
+        <div>
+          <p class="eyebrow"><span class="index">04 /</span> Contact</p>
+          <h2 id="contact-title">Start a note<span>.</span></h2>
+          <p class="section-intro">
+            Use the form to preview a project note. It stays in this tab and
+            does not send email.
+          </p>
+          <a class="text-link" href="https://github.com/ant115"
+            >My GitHub profile <span aria-hidden="true">↗</span></a
+          >
+        </div>
+        <form id="contact-form">
+          <p class="form-hint">Name, email, and message are required.</p>
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Your name</label
+              ><input
+                id="name"
+                name="name"
+                autocomplete="name"
+                required
+                minlength="2"
+                maxlength="70"
+                pattern=".*\S.*"
+                aria-describedby="name-error"
+              /><span class="error" id="name-error"></span>
+            </div>
+            <div class="field">
+              <label for="email">Email address</label
+              ><input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+                maxlength="254"
+                aria-describedby="email-error"
+              /><span class="error" id="email-error"></span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="topic">Topic</label
+            ><select id="topic" name="topic">
+              <option>General question</option>
+              <option>Cloud systems</option>
+              <option>Memory forensics</option>
+              <option>Web development</option>
+            </select>
+          </div>
+          <fieldset>
+            <legend>How much detail?</legend>
+            <div class="choices">
+              <label
+                ><input
+                  type="radio"
+                  name="detail"
+                  value="Brief overview"
+                  checked
+                />
+                Brief overview</label
+              ><label
+                ><input type="radio" name="detail" value="Technical detail" />
+                Technical detail</label
+              >
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="message">Message</label
+            ><span class="form-hint" id="message-hint"
+              >15–1,200 characters.</span
+            ><textarea
+              id="message"
+              name="message"
+              rows="4"
+              required
+              minlength="15"
+              maxlength="1200"
+              aria-describedby="message-hint message-error"
+            ></textarea
+            ><span class="error" id="message-error"></span>
+          </div>
+          <label class="check"
+            ><input type="checkbox" name="includeBody" checked /> Include my
+            message text in the preview</label
+          >
+          <button class="primary" id="preview-button" type="submit" disabled>
+            Preview my note <span aria-hidden="true">→</span>
+          </button>
+          <noscript
+            ><p>
+              Enable JavaScript to preview a note. Nothing is submitted.
+            </p></noscript
+          >
+          <p
+            id="form-status"
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+          ></p>
+          <div id="note-preview" hidden></div>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <span
+          >Antoine Eulacia <span aria-hidden="true">/</span> IT field
+          notes</span
+        ><a href="#home">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
